@@ -1,4 +1,4 @@
-Welcome to the Shalam wiki!
+Welcome to the Shalam wiki! If you're looking to get started, check out the [Quick Start](Quick-Start)
 
 ## Contributing
 
@@ -6,7 +6,7 @@ If you're interested in hacking on Shalam, check out our instructions on [gettin
 
 ## Useful Information
 
-- [Installation](/Performance/shalam/wiki/Installation)
-- [FAQ](/Performance/shalam/wiki/FAQ)
-- [Packages](/Performance/shalam/wiki/Package-Support)
-- [Git Support](/Performance/shalam/wiki/Git-Support)
+- [Installation](Installation)
+- [FAQ](FAQ)
+- [Packages](Package-Support)
+- [Git Support](Git-Support)
