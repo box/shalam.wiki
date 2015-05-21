@@ -15,6 +15,14 @@ Some other dependencies may be required depending on your setup. You can find mo
 
 At this point, you should be ready to start hacking!
 
+
 ## Testing
 
 To run the tests, simply execute `npm test` in the root of the repository.
+
+
+## Contributing
+
+Once you've put together a commit, please see our contributing guidelines for instructions on submitting an issue and/or proper pull request. We'll do our best to respond as quickly as possible!
+
+https://github.com/box/shalam/blob/master/CONTRIBUTING.md
