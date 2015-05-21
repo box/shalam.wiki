@@ -6,7 +6,6 @@ If you're interested in hacking on Shalam, check out our instructions on [gettin
 
 ## Useful Information
 
-- [Installation](Installation)
 - [FAQ](FAQ)
 - [Packages](Package-Support)
 - [Git Support](Git-Support)
