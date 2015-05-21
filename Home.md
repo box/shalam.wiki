@@ -2,7 +2,7 @@ Welcome to the Shalam wiki! If you're looking to get started, check out the [Qui
 
 ## Contributing
 
-If you're interested in hacking on Shalam, check out our instructions on [getting a local development environment set up](/Performance/shalam/wiki/Hacking-on-Shalam).
+If you're interested in hacking on Shalam, check out our instructions on [getting a local development environment set up](/box/shalam/wiki/Hacking-on-Shalam).
 
 ## Useful Information
 
