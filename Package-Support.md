@@ -44,7 +44,7 @@ A `shalam` member is added to the root of any `package.json` file as an array. W
 
 ### Versioning
 
-Additionally, a `shalamVersion` member may be added to `package.json`. It uses [semantic versioning](http://semver.org/) syntax.
+Additionally, a `shalamVersion` member may be added to `package.json`. It uses [semantic versioning](http://semver.org/) syntax. Defining this value will cause versions of Shalam that do not satisfy the provided requirement to quit with an exit code of `1`.
 
 ```json
 
