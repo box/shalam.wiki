@@ -10,7 +10,6 @@ shalam:
 Keeping track of this is not ideal. Instead, Shalam supports the use of a field in `package.json`:
 
 ```json
-
 {
   "name": "my-webapp",
   "version": "0.1.2",
@@ -41,6 +40,30 @@ Keeping track of this is not ideal. Instead, Shalam supports the use of a field 
 ```
 
 A `shalam` member is added to the root of any `package.json` file as an array. When `shalam --package` is run from any path within a project containing a package.json file, each instruction within the `shalam` member is executed.
+
+
+### Versioning
+
+Additionally, a `shalamVersion` member may be added to `package.json`. It uses [semantic versioning](http://semver.org/) syntax.
+
+```json
+
+{
+  "name": "my-webapp",
+  "version": "0.1.2",
+  "devDependencies": {
+    "shalam": "1.0.x"
+  },
+  "shalamVersion": ">=1.0.2",
+  "shalam": [
+    {
+        "css": "css/admin",
+        "img": "img/admin",
+        "sprite": "img/admin/sprite"
+    }
+  ]
+}
+```
 
 
 ## Projects without `package.json`
